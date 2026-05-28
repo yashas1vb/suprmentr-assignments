@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Hero</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #f8fafc;
+      }
+
+      /* HERO CONTAINER */
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 100vh;
+        padding: 40px 8%;
+        gap: 40px;
+      }
+
+      /* LEFT CONTENT */
+      .hero-text {
+        flex: 1;
+      }
+
+      .hero-text h1 {
+        font-size: 42px;
+        margin-bottom: 15px;
+        color: #1e293b;
+      }
+
+      .hero-text p {
+        font-size: 16px;
+        color: #475569;
+        margin-bottom: 20px;
+        max-width: 500px;
+      }
+
+      .buttons {
+        display: flex;
+        gap: 15px;
+      }
+
+      .btn {
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+
+      .primary {
+        background: #3b82f6;
+        color: white;
+      }
+
+      .secondary {
+        background: transparent;
+        border: 1px solid #3b82f6;
+        color: #3b82f6;
+      }
+
+      /* RIGHT IMAGE */
+      .hero-img {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+      }
+
+      .hero-img img {
+        width: 100%;
+        max-width: 400px;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 768px) {
+        .hero {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .buttons {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <section class="hero">
+      <!-- LEFT -->
+      <div class="hero-text">
+        <h1>Build Something Amazing 🚀</h1>
+        <p>
+          Learn modern web development with clean UI, responsive layouts, and
+          scalable architecture using best practices.
+        </p>
+
+        <div class="buttons">
+          <button class="btn primary">Get Started</button>
+          <button class="btn secondary">Learn More</button>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="hero-img">
+        <img src="https://via.placeholder.com/400" alt="hero image" />
+      </div>
+    </section>
+  </body>
+</html>
